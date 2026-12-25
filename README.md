@@ -40,18 +40,18 @@ Total: **906** lines of code across **24** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 80
+- **Releases**: 1 · **Merged PRs**: 22 · **Open PRs**: 1 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 80
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 5 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-25 | 0 | 7 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-25 | 0 | 7 | 0 | 0 | 0 | 8 |
-| last180d | 2026-06-27 | 0 | 8 | 0 | 0 | 0 | 13 |
-| 360d | 2025-12-29 | 1 | 20 | 0 | 0 | 0 | 24 |
-| last720d | 2025-01-03 | 1 | 20 | 0 | 0 | 0 | 28 |
+| 30d | 2026-11-25 | 0 | 5 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-26 | 0 | 7 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-26 | 0 | 7 | 1 | 0 | 0 | 8 |
+| last180d | 2026-06-28 | 0 | 8 | 1 | 0 | 0 | 13 |
+| 360d | 2025-12-30 | 1 | 20 | 1 | 0 | 0 | 24 |
+| last720d | 2025-01-04 | 1 | 20 | 1 | 0 | 0 | 28 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for websum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:51:11Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:41:54Z._
